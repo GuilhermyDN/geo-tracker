@@ -1,0 +1,80 @@
+﻿# Dependencies
+node_modules/
+bower_components/
+vendor/
+.pnp
+.pnp.js
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+venv_backup/
+env/
+.venv/
+*.egg-info/
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+.nuxt/
+.cache/
+target/
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+*.env
+!.env.example
+*.pem
+*.key
+*.crt
+*.pfx
+*.p12
+credentials.json
+token.json
+service-account*.json
+*-secret*.json
+
+# Databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude
+.claude/
+CLAUDE.md
+
+# Local files
+*.bak
+*.tmp
+*.swp
+
+# Large archives in repo (usually source, not artifact)
+*.zip
+*.rar
+*.tar.gz
+*.7z
+
+# Stripe / keys in plaintext (defense in depth)
+*stripe*key*.txt
+*sk_live*
+*sk_test*
